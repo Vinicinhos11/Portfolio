@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinicius Ferreira | Dev em Formação</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- PARTÍCULAS DE FUNDO -->
+    <div class="bg-grid"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>vini<span class="logo-dot">/</span><span class="logo-bracket">&gt;</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home"><span class="nav-num">01.</span> Home</a></li>
+                <li><a href="#sobre"><span class="nav-num">02.</span> Sobre</a></li>
+                <li><a href="#habilidades"><span class="nav-num">03.</span> Skills</a></li>
+                <li><a href="#projetos"><span class="nav-num">04.</span> Projetos</a></li>
+                <li><a href="#contato"><span class="nav-num">05.</span> Contato</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Alternar modo escuro">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    Disponível para estágio
+                </div>
+                <h1 class="hero-title">
+                    Olá, eu sou o<br>
+                    <span class="name-highlight">Vinicius</span> 
+                    <div class="typing-wrapper">
+                        <span id="typed-text"></span><span class="cursor">|</span>
+                    </div>
+                </h1>
+                <p class="hero-desc">
+                    17 anos, 3º ano do Ensino Médio, cursando Técnico em Desenvolvimento de Sistemas. 
+                    Fascinado por tecnologia e sempre buscando aprender coisas novas. 🚀
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">
+                        <i class="fas fa-folder-open"></i> Ver Projetos
+                    </a>
+                    <a href="#sobre" class="btn btn-ghost">
+                        Saiba Mais <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-num">3</span>
+                        <span class="stat-label">Projetos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-num">6</span>
+                        <span class="stat-label">Tecnologias</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-num">∞</span>
+                        <span class="stat-label">Vontade</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-filename">vinicius.py</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="c-keyword">class</span> <span class="c-class">Vinicius</span>:
+    <span class="c-keyword">def</span> <span class="c-func">__init__</span>(self):
+        self.idade    = <span class="c-num">17</span>
+        self.nivel    = <span class="c-str">"estudante"</span>
+        self.foco     = <span class="c-str">"full-stack"</span>
+        self.meta     = <span class="c-str">"crescer sempre"</span>
+
+    <span class="c-keyword">def</span> <span class="c-func">status</span>(self):
+        <span class="c-keyword">return</span> <span class="c-str">"aprendendo todo dia 💻"</span>
+
+<span class="c-comment"># Inicializando...</span>
+eu = <span class="c-class">Vinicius</span>()
+<span class="c-func">print</span>(eu.status())</code></pre>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <span>scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="about reveal">
+            <div class="container">
+                <div class="section-label">// sobre mim</div>
+                <h2 class="section-title">Quem sou eu?</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Atualmente curso o <strong>3º ano do Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas</strong>. 
+                            Tenho 17 anos e busco constantemente aprender novas tecnologias para construir aplicações eficientes e modernas.
+                        </p>
+                        <p>
+                            Meu foco está no desenvolvimento <strong>Full-Stack e Python</strong>, com grande interesse em lógica de 
+                            programação e design de interfaces intuitivas.
+                        </p>
+                        <div class="about-cards">
+                            <div class="about-card">
+                                <i class="fas fa-user"></i>
+                                <div>
+                                    <strong>Idade</strong>
+                                    <span>17 anos</span>
+                                </div>
+                            </div>
+                            <div class="about-card">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <strong>Escolaridade</strong>
+                                    <span>3º Ano do Ensino Médio</span>
+                                </div>
+                            </div>
+                            <div class="about-card">
+                                <i class="fas fa-laptop-code"></i>
+                                <div>
+                                    <strong>Curso</strong>
+                                    <span>Desenvolvimento de Sistemas</span>
+                                </div>
+                            </div>
+                            <div class="about-card">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Local</strong>
+                                    <span>Brasil</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-right">
+                        <div class="terminal-box">
+                            <div class="terminal-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="terminal-title">terminal</span>
+                            </div>
+                            <div class="terminal-body">
+                                <p><span class="t-prompt">$</span> whoami</p>
+                                <p class="t-out">Vinicius Ferreira</p>
+                                <p><span class="t-prompt">$</span> cat objetivo.txt</p>
+                                <p class="t-out">Conseguir meu primeiro estágio</p>
+                                <p class="t-out">e nunca parar de aprender.</p>
+                                <p><span class="t-prompt">$</span> echo $STATUS</p>
+                                <p class="t-out t-green">aprendendo_todo_dia</p>
+                                <p class="t-blink"><span class="t-prompt">$</span> <span class="cursor-blink">▌</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="skills reveal">
+            <div class="container">
+                <div class="section-label">// habilidades</div>
+                <h2 class="section-title">O que eu sei fazer</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" style="--i:0">
+                        <div class="skill-icon html">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>HTML5</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+                        <span class="skill-level">Intermediário</span>
+                    </div>
+                    <div class="skill-card" style="--i:1">
+                        <div class="skill-icon css">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS3</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                        <span class="skill-level">Intermediário</span>
+                    </div>
+                    <div class="skill-card" style="--i:2">
+                        <div class="skill-icon js">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+                        <span class="skill-level">Em desenvolvimento</span>
+                    </div>
+                    <div class="skill-card" style="--i:3">
+                        <div class="skill-icon python">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3>Python</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+                        <span class="skill-level">Intermediário</span>
+                    </div>
+                    <div class="skill-card" style="--i:4">
+                        <div class="skill-icon sql">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>SQL</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+                        <span class="skill-level">Básico</span>
+                    </div>
+                    <div class="skill-card" style="--i:5">
+                        <div class="skill-icon git">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h3>Git</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+                        <span class="skill-level">Intermediário</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projetos" class="projects reveal">
+            <div class="container">
+                <div class="section-label">// projetos</div>
+                <h2 class="section-title">O que eu construí</h2>
+                <div class="projects-grid">
+                    <div class="project-card" style="--i:0">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-school"></i></div>
+                            <div class="project-links">
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Vinicinhos11/jo-ken-po.git" target="_blank" class="social-card github">▶ Link do projeto ◀</a>
+                        <h3>Jogo Jo-ken-po</h3>
+                        <p>Projeto divertido e muito conhecido, desenvolvido para jogar e disputar sorte com seus amigos, usando HTML, CSS e JS.</p>
+                        <div class="tags">
+                            <span class="tag-python">HTML</span>
+                            <span class="tag-sql">CSS e JS</span>
+                        </div>
+                    </div>
+                    <div class="project-card" style="--i:1">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-globe"></i></div>
+                            <div class="project-links">
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Vinicinhos11/Site-Clinica.git" target="_blank" class="social-card github">▶ Link do projeto ◀</a>
+                        <h3>Clínica Médica on-line</h3>
+                        <p>Este projeto é um site de uma clínica médica, com intuito de oferecer serviços médicos de forma remota. Desenvolvido com HTML5, CSS3 e JavaScript.</p>
+                        <div class="tags">
+                            <span class="tag-html">HTML</span>
+                            <span class="tag-css">CSS</span>
+                        </div>
+                    </div>
+                    <div class="project-card" style="--i:2">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fas fa-weight"></i></div>
+                            <div class="project-links">
+                                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Vinicinhos11/atividades-condicionais-python.git" target="_blank" class="social-card github">▶ Link do projeto ◀</a>
+                        <h3>Calculadora de IMC e outras atividades</h3>
+                        <p>Aplicação web interativa para cálculo de Índice de Massa Corporal, e outras atividades relacionadas.</p>
+                        <div class="tags">
+                            <span class="tag-css">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="contact reveal">
+            <div class="container">
+                <div class="section-label">// contato</div>
+                <h2 class="section-title">Vamos Conversar?</h2>
+                <p class="contact-sub">Estou em busca de oportunidades de estágio e novos desafios na área de tecnologia. Me chama! 👋</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/vinicius-ferreira-68a9b0365" target="_blank" class="social-card linkedin">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                              <strong>LinkedIn</strong>
+                            <span>vinicius-ferreira</span>
+                        </div>
+                        <i class="fas fa-arrow-right arrow-icon"></i>
+                    </a>
+                    <a href="https://www.github.com/Vinicinhos11" target="_blank" class="social-card github">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <strong>GitHub</strong>
+                            <span>Vinicinhos11</span>
+                        </div>
+                        <i class="fas fa-arrow-right arrow-icon"></i>
+                    </a>
+                    <a href="mailto:viniciusferreiran25@gmail.com" class="social-card email">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>viniciusferreiran25@gmail.com</span>
+                        </div>
+                        <i class="fas fa-arrow-right arrow-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com <span class="heart">❤️</span> por <strong>Vinicius Ferreira</strong> &mdash; 2026</p>
+        <p class="footer-sub">Feito com HTML, CSS & JS puro 🧑‍💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
